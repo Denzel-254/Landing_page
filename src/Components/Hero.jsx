@@ -7,7 +7,7 @@ function Hero() {
             <div>
                 <h1 className="text-6xl font-bold text-orange-300 my-4 mx-4 md:w-150 mt-15">Welcome to TechVerse and book your Events with us</h1>
                 <p className="text-xl text-gray-200 my-4 mx-4 md:my-7 md:w-100">Your Gateway to Tech Events. Never miss any event again. We assure you the best experience.</p>
-                <button className="bg-orange-300 text-white px-6 py-3 rounded-full hover:bg-orange-500 my-6 mx-4 cursor-pointer">Book Now</button>
+                <button className="bg-orange-300 text-white animate-pulse px-6 py-3 rounded-full hover:bg-orange-500 my-6 mx-4 cursor-pointer">Book Now</button>
             </div>
         </div>
     )
